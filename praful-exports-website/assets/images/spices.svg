@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320" role="img" aria-label="Spices Category">
+  <rect width="500" height="320" fill="#eef5ff"/>
+  <circle cx="160" cy="155" r="52" fill="#c98d40"/>
+  <circle cx="250" cy="145" r="48" fill="#c2572c"/>
+  <circle cx="325" cy="165" r="40" fill="#daaa55"/>
+  <text x="50%" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1f2d3d">Spices</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320" role="img" aria-label="Electronics Category">
+  <rect width="500" height="320" fill="#eef5ff"/>
+  <rect x="120" y="90" width="180" height="120" rx="12" fill="#0066cc"/>
+  <rect x="140" y="108" width="140" height="84" rx="6" fill="#dcefff"/>
+  <rect x="320" y="115" width="60" height="95" rx="10" fill="#6ea8dd"/>
+  <circle cx="350" cy="190" r="7" fill="#fff"/>
+  <text x="50%" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1f2d3d">Electronics</text>
+</svg>

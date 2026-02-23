@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320" role="img" aria-label="Textiles Category">
+  <rect width="500" height="320" fill="#eef5ff"/>
+  <rect x="95" y="95" width="90" height="120" rx="10" fill="#6ea8dd"/>
+  <rect x="185" y="85" width="90" height="130" rx="10" fill="#0066cc"/>
+  <rect x="275" y="105" width="90" height="110" rx="10" fill="#8bc0ef"/>
+  <text x="50%" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1f2d3d">Textiles</text>
+</svg>

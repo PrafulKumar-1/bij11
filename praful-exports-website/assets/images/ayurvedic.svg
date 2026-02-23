@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320" role="img" aria-label="Ayurvedic Category">
+  <rect width="500" height="320" fill="#eef5ff"/>
+  <path d="M130 210c30-70 70-110 130-130-12 48-54 116-130 130z" fill="#0066cc"/>
+  <path d="M250 210c18-48 52-95 112-120-10 58-52 115-112 120z" fill="#7eb2e6"/>
+  <text x="50%" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1f2d3d">Ayurvedic</text>
+</svg>
